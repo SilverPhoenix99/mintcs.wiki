@@ -16,12 +16,10 @@ kNMATCH
 
 variables / constants (vm)
 --------------------------
-kASSIGN
 kCLASS
 kCOLON3
 kFOR
 kMODULE
-kSELF
 tSTRING_DVAR
 tBACK_REF
 tCONSTANT
