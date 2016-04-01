@@ -46,3 +46,19 @@ var INDEX_SYMBOL_A = closure.IndexOf(SYMBOL_A_CONSTANT);
     return $result;
 };
 ```
+
+### Objective 3
+
+```csharp
+// imt> a = 1
+
+var closure = new Closure(self); // index of 'self' is always 0
+
+var SYMBOL_A_CONSTANT = new Symbol("a");
+var INDEX_SYMBOL_A = closure.IndexOf(SYMBOL_A_CONSTANT);
+
+() => {
+    return closure[INDEX_SYMBOL_A] = new Fixnum(1);
+};
+```
+
