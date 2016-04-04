@@ -1,18 +1,8 @@
 ```
-types
------
-tQSYMBOLS_BEG (symbol + array) no interpolation
-tSYMBOLS_BEG  (symbol + array)
-tIMAGINARY
-tRATIONAL
-
 hash
 ----
 kLBRACE
 kASSOC
-
-symbol + hash/parameters
-------------------------
 tLABEL
 tLABEL_END
 
@@ -81,12 +71,19 @@ parameters
 ----------
 kDSTAR
 kSTAR
+tLABEL
+tLABEL_END
 
 regexp
 ------
 tREGEXP_END
 kMATCH
 kNMATCH
+
+types
+-----
+tIMAGINARY
+tRATIONAL
 
 ???
 ---
