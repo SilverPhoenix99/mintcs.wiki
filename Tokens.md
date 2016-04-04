@@ -3,8 +3,6 @@ types
 -----
 tQSYMBOLS_BEG (symbol + array) no interpolation
 tSYMBOLS_BEG  (symbol + array)
-tQWORDS_BEG   (string + array) no interpolation
-tWORDS_BEG    (string + array)
 tIMAGINARY
 tRATIONAL
 
@@ -35,9 +33,10 @@ tNTH_REF
 
 methods
 -------
+kCOLON2
 kDEF
 kDEFINED
-kANDDOT
+kDOT / kANDDOT
 kALIAS
 kAMPER
 kAPP_BEGIN
@@ -76,17 +75,12 @@ kUNDEF
 kUPLUS
 kXOR
 kYIELD
+tOP_ASGN ('&&' and '||' implemented)
 
 parameters
 ----------
 kDSTAR
 kSTAR
-
-methods + variables
--------------------
-kCOLON2
-kDOT
-tOP_ASGN ('&&' and '||' implemented)
 
 regexp
 ------
