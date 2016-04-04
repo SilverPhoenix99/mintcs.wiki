@@ -1,18 +1,22 @@
 ```
-kENSURE
-kRESCUE
-kRESCUE_MOD
+types
+-----
+tQSYMBOLS_BEG (symbol + array) no interpolation
+tSYMBOLS_BEG  (symbol + array)
+tQWORDS_BEG   (string + array) no interpolation
+tWORDS_BEG    (string + array)
+tIMAGINARY
+tRATIONAL
 
 hash
 ----
 kLBRACE
 kASSOC
 
-regexp
-------
-tREGEXP_END
-kMATCH
-kNMATCH
+symbol + hash/parameters
+------------------------
+tLABEL
+tLABEL_END
 
 variables / constants (vm)
 --------------------------
@@ -34,7 +38,6 @@ methods
 kDEF
 kDEFINED
 kANDDOT
-kANDOP
 kALIAS
 kAMPER
 kAPP_BEGIN
@@ -62,7 +65,6 @@ kMUL
 kNEG
 kNEQ
 kNOTOP
-kOROP
 kPERCENT
 kPIPE
 kPLUS
@@ -84,29 +86,23 @@ methods + variables
 -------------------
 kCOLON2
 kDOT
-tOP_ASGN
+tOP_ASGN ('&&' and '||' implemented)
 
-symbol + hash/parameters
-------------------------
-tLABEL
-tLABEL_END
-
-types
------
-tQSYMBOLS_BEG (symbol + array) no interpolation
-tSYMBOLS_BEG  (symbol + array)
-tQWORDS_BEG   (string + array) no interpolation
-tWORDS_BEG    (string + array)
-tIMAGINARY
-tRATIONAL
+regexp
+------
+tREGEXP_END
+kMATCH
+kNMATCH
 
 ???
 ---
 k__ENCODING__
-tIDENTIFIER
 kBREAK <value>?
 kNEXT  <value>?
 kREDO
 kRETRY
 kRETURN
+kENSURE
+kRESCUE
+kRESCUE_MOD
 ```
