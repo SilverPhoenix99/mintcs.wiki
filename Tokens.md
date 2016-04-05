@@ -1,10 +1,6 @@
 ```
 hash
 ----
-kLBRACE
-kASSOC
-tLABEL
-tLABEL_END
 kDSTAR
 
 variables / constants (vm)
