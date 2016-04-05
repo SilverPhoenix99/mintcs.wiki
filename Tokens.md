@@ -2,7 +2,10 @@
 hash
 ----
 kDSTAR (**h)
-    compiler transform: { a: 1, **h, b: 2 } -> { a: 1 }.MergeSelf(Hash.Cast(h)).MergeSelf({ b: 2 })
+    compiler transform:
+        { a: 1, **h, b: 2 }
+        becomes:
+        { a: 1 }.MergeSelf(Hash.Cast(h)).MergeSelf({ b: 2 })
 
 variables / constants (vm)
 --------------------------
