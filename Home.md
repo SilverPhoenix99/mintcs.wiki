@@ -11,14 +11,24 @@
 
 #Parameters
 
-
     call (sender):
-        ruby : <expr>, *<expr>, <label>: <expr>, <expr> => <expr>, **<expr>, &<expr>
-	       Simple  Splat    Key              Key               Options   Block
+        ruby : <expr>                   # Req
+               *<expr>                  # Rest
+               <label>: <expr>          # KeyOpt
+               <expr> => <expr>         # KeyOpt
+               **<expr>                 # KeyRest
+               &<expr>                  # Block
 
     def (receiver):
-        C#   : <type> <name>, <type> <name> = <value>, params <type>[] <name>, <delegate> <name>
-               Req/KeyReq     Opt/KeyOpt               Rest                    Block
+        C# :   <type> <name>           // Req/KeyReq
+               <type> <name> = <value> // Opt/KeyOpt
+               params <type>[] <name>  // Rest
+               <delegate> <name>       // Block (last argument or immediately before params)
 
-        ruby : <name>, <name> = <expr>, *<name>, <label>:, <label>: <expr>, **<name>, &<name>
-               Req     Opt              Rest     KeyReq    KeyOpt           KeyRest   Block
+        ruby : <name>                   # Req
+               <name> = <expr>          # Opt
+               <label>:                 # KeyReq
+               <label>: <expr>          # KeyOpt
+               *<name>                  # Rest
+               **<name>                 # KeyRest
+               &<name>                  # Block
