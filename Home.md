@@ -13,9 +13,9 @@
 
     call (sender):
         ruby : <expr>                   # Req
-               *<expr>                  # Rest
                <label>: <expr>          # KeyOpt
                <expr> => <expr>         # KeyOpt
+               *<expr>                  # Rest
                **<expr>                 # KeyRest
                &<expr>                  # Block
 
