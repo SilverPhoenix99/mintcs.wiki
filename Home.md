@@ -32,3 +32,11 @@
                *<name>                  # Rest
                **<name>                 # KeyRest
                &<name>                  # Block
+
+# KeyOpt call arguments
+
+Example: `f(a: 1)`
+
+They are passed as a 2 element array, since the CallSite knows that that parameter is a KeyOpt.
+
+So, it is transformed into: `site<'f'>.Call(new Array() { new Symbol("a"), new Fixnum(1) })`
