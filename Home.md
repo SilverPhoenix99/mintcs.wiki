@@ -5,6 +5,10 @@
     ["a#@b"].inspect
 ```
 
+* Configurations:
+ * Compiler's default CallSiteBinder implementation.
+ * PolymorphicSiteBinder maximum cache size threshold.
+
 #Notes
 
 * `alias` and `alias_method` create a copy of the method, instead of using the original.
