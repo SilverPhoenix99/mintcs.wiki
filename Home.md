@@ -12,26 +12,27 @@
 #Parameters
 
     call (sender):
-        ruby : <expr>                   # Req
-               <label>: <expr>          # KeyOpt
-               <expr> => <expr>         # KeyOpt
+        ruby : <expr>                   # Required
+               <label>: <expr>          # KeyRequired
+               <expr> => <expr>         # KeyRequired
                *<expr>                  # Rest
                **<expr>                 # KeyRest
                &<expr>                  # Block
 
     def (receiver):
-        C# :   <type> <name>           // Req/KeyReq
-               <type> <name> = <value> // Opt/KeyOpt
+        C# :   <type> <name>           // Required/KeyRequired
+               <type> <name> = <value> // Optional/KeyOptional
                params <type>[] <name>  // Rest
                <delegate> <name>       // Block (last argument or immediately before params)
 
-        ruby : <name>                   # Req
-               <name> = <expr>          # Opt
-               <label>:                 # KeyReq
-               <label>: <expr>          # KeyOpt
+        ruby : <name>                   # Required
+               <name> = <expr>          # Optional
+               <label>:                 # KeyRequired
+               <label>: <expr>          # KeyOptional
                *<name>                  # Rest
                **<name>                 # KeyRest
                &<name>                  # Block
+               (<name> {, <name>}+)     # Parallel
 
 # KeyOpt call arguments
 
