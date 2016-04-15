@@ -41,7 +41,6 @@ kCMP
 kDIV
 kDO / kLBRACE2
 kDO_BLOCK / kLBRACE_ARG
-kEQ
 kEQQ
 kGEQ
 kGREATER
@@ -53,8 +52,6 @@ kLSHIFT
 kMINUS
 kMUL
 kNEG
-kNEQ
-kNOTOP
 kPERCENT
 kPIPE
 kPLUS
@@ -72,7 +69,6 @@ parameters
 ----------
 kDSTAR
 kSTAR
-tLABEL
 tLABEL_END
 
 regexp
