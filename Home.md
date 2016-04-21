@@ -38,6 +38,20 @@
                &<name>                  # Block
                (<name> {, <name>}+)     # Parallel
 
+## C# Definition (prototype)
+
+```C#
+iObject Method(
+                 iObject       req,
+                 iObject       opt = null,    // [Optional]
+    [Key]        iObject       keyreq,        // [Key]
+    [Key]        iObject       keyopt = null, // [Key] + [Optional]
+    [Key]        Hash          keyrest,       // [Key] + Hash
+                 Func<iObject> block,         // Delegate, last parameter or before [ParamArray]
+          params iObject[]     rest           // [ParamArray]
+)
+```
+
 # KeyOpt call arguments
 
 Example: `f(a: 1)`
