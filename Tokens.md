@@ -1,12 +1,4 @@
 ```
-hash
-----
-kDSTAR (**h)
-    compiler transform:
-        { a: 1, **h, b: 2 }
-        becomes:
-        { a: 1 }.MergeSelf(Hash.Cast(h)).MergeSelf({ b: 2 })
-
 variables / constants (vm)
 --------------------------
 kCLASS
@@ -27,49 +19,18 @@ methods
 kCOLON2
 kDEF
 kDEFINED
-kDOT / kANDDOT
 kALIAS
-kAMPER
 kAPP_BEGIN
 kAPP_END
-kAREF
-kASET
 kBACKTICK / tXSTRING_BEG
-kBIN_AND
 kCASE / kWHEN
-kCMP
-kDIV
 kDO / kLBRACE2
 kDO_BLOCK / kLBRACE_ARG
-kEQQ
-kGEQ
-kGREATER
 kLAMBDA
-kLBRACK2 (aref)
-kLEQ
-kLESS
-kLSHIFT
-kMINUS
-kMUL
-kNEG
-kPERCENT
-kPIPE
-kPLUS
-kPOW
-kRSHIFT
 kSUPER
-kUMINUS
 kUNDEF
-kUPLUS
-kXOR
 kYIELD
-tOP_ASGN ('&&' and '||' implemented)
-
-parameters
-----------
-kDSTAR
-kSTAR
-tLABEL_END
+tOP_ASGN
 
 regexp
 ------
