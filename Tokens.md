@@ -16,6 +16,7 @@ tNTH_REF
 
 methods
 -------
+tOP_ASGN
 kCOLON2
 kDEF
 kDEFINED
@@ -30,7 +31,6 @@ kLAMBDA
 kSUPER
 kUNDEF
 kYIELD
-tOP_ASGN
 
 regexp
 ------
