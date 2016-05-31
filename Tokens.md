@@ -11,7 +11,6 @@ tCONSTANT
 tCVAR
 tFID
 tGVAR
-tIVAR
 tNTH_REF
 
 methods
