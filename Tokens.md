@@ -16,7 +16,6 @@ tNTH_REF
 
 methods
 -------
-tOP_ASGN
 kCOLON2
 kDEF
 kDEFINED
