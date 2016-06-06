@@ -3,7 +3,7 @@ variables / constants (vm)
 --------------------------
 kCLASS
 kCOLON3
-kFOR
+kFOR (transform into call to #each)
 kMODULE
 tSTRING_DVAR
 tBACK_REF
