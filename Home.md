@@ -12,6 +12,7 @@
 #Notes
 
 * `alias` and `alias_method` create a copy of the method, instead of using the original.
+* Example of Regexp with `'\n'` delimiter and line jump: `eval("%r\n\#{<<EOS}\na\nEOS\ni")`
 
 #Parameters
 
