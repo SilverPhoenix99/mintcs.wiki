@@ -1,6 +1,4 @@
-# Compiler Components to implemented
-
-## Variables / Constants (VM)
+# Variables / Constants (VM)
 
 ```
 kCLASS
@@ -16,7 +14,7 @@ tGVAR
 tNTH_REF
 ```
 
-## Methods
+# Methods
 ```
 kALIAS
 kAPP_BEGIN
@@ -34,20 +32,20 @@ kUNDEF
 kYIELD
 ```
 
-## Regexp
+# Regexp
 ```
 tREGEXP_BEG
 kMATCH
 kNMATCH
 ```
 
-## Types
+# Types
 ```
 tIMAGINARY
 tRATIONAL
 ```
 
-## Other
+# Other
 ```
 k__ENCODING__
 kBREAK <value>?
