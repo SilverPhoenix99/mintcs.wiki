@@ -1,6 +1,8 @@
+# Compiler Components to implemented
+
+## Variables / Constants (VM)
+
 ```
-variables / constants (vm)
---------------------------
 kCLASS
 kCOLON3
 kFOR (transform into call to #each)
@@ -12,37 +14,41 @@ tCVAR
 tFID
 tGVAR
 tNTH_REF
+```
 
-methods
--------
-kCOLON2
-kDEF
-kDEFINED
+## Methods
+```
 kALIAS
 kAPP_BEGIN
 kAPP_END
 kBACKTICK / tXSTRING_BEG
 kCASE / kWHEN
+kCOLON2
+kDEF
+kDEFINED
 kDO / kLBRACE2
 kDO_BLOCK / kLBRACE_ARG
 kLAMBDA
 kSUPER
 kUNDEF
 kYIELD
+```
 
-regexp
-------
-tREGEXP_END
+## Regexp
+```
+tREGEXP_BEG
 kMATCH
 kNMATCH
+```
 
-types
------
+## Types
+```
 tIMAGINARY
 tRATIONAL
+```
 
-???
----
+## Other
+```
 k__ENCODING__
 kBREAK <value>?
 kNEXT  <value>?
@@ -52,61 +58,4 @@ kRETURN
 kENSURE
 kRESCUE
 kRESCUE_MOD
-```
-
-# Compiler Components to implemented
-```
-kALIAS
-kAMPER
-kAPP_BEGIN
-kAPP_END
-kAREF
-kASET
-kBACKSLASH
-kBACKTICK
-kBREAK
-kCASE
-kCLASS
-kCOLON
-kCOLON2
-kCOLON3
-kDEF
-kDEFINED
-kDO
-kDO_BLOCK
-kDO_COND
-kDO_LAMBDA
-kENSURE
-kFOR
-kIN
-kLAMBDA
-kLAMBEG
-kLBRACE2
-kLBRACE_ARG
-kMATCH
-kMODULE
-kNEXT
-kNMATCH
-kREDO
-kRESCUE
-kRESCUE_MOD
-kRETRY
-kRETURN
-kSUPER
-kUNDEF
-kWHEN
-kYIELD
-k__ENCODING__
-tBACK_REF
-tCONSTANT
-tCVAR
-tFID
-tGVAR
-tIMAGINARY
-tNTH_REF
-tRATIONAL
-tREGEXP_BEG
-tSPACE
-tSTRING_DVAR
-tXSTRING_BEG
 ```
