@@ -1,4 +1,4 @@
-* Parameter: compile time definition
+* Parameter: compile time definition that an argument must respect when passed to a method.
 * Argument: the run time value of a parameter passed to a method.
 
 ```
