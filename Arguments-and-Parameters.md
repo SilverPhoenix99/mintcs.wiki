@@ -1,5 +1,7 @@
 * Parameter: compile time definition that an argument must respect when passed to a method.
 * Argument: the run time value of a parameter passed to a method.
+* Empty double splat (`**{}`) argument is ignored (same as not being there).
+ * This is different from passing an empty hash variable, which is not ignored: `h = {}; f(**h)`
 
 ```
 ParameterInformation (counter/arity) - project Mint.Reflection
