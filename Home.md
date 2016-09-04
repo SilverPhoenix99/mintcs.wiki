@@ -13,6 +13,10 @@
 
 * `alias` and `alias_method` create a copy of the method, instead of using the original.
 * Example of Regexp with `'\n'` delimiter and line jump: `eval("%r\n\#{<<EOS}\na\nEOS\ni")`
+* Equality:
+ * `==       =>   iObject#Equals(iObject) (by default equal?)`
+ * `equal?   =>   object::ReferenceEquals(object, object)`
+ * `eql?     =>   (iObject i, iObject a) => i.hash == a.hash`
 
 #Parameters
 
