@@ -13,10 +13,6 @@
 
 * `alias` and `alias_method` create a copy of the method, instead of using the original.
 * Example of Regexp with `'\n'` delimiter and line jump: `eval("%r\n\#{<<EOS}\na\nEOS\ni")`
-* Equality:
- * `==       =>   iObject#Equals(iObject) (by default equal?)`
- * `equal?   =>   object::ReferenceEquals(object, object)`
- * `eql?     =>   (iObject i, iObject a) => i.hash == a.hash`
 
 #Parameters
 
@@ -64,3 +60,10 @@ Example: `f(a: 1)`
 They are passed as a 2 element array, since the CallSite knows that that parameter is a KeyOpt.
 
 So, it is transformed into: `site<'f'>.Call(new Array() { new Symbol("a"), new Fixnum(1) })`
+
+# Equality
+ ```
+==       =>   iObject#Equals(iObject) (by default equal?)
+equal?   =>   object::ReferenceEquals(object, object)
+eql?     =>   (iObject i, iObject a) => i.hash == a.hash
+```
