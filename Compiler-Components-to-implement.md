@@ -1,14 +1,9 @@
 # Variables / Constants (VM)
 
 ```
-kCLASS
-kCOLON2 (for module names)
-kCOLON3
 kFOR (transform into call to #each)
-kMODULE
 tSTRING_DVAR
 tBACK_REF
-tCONSTANT
 tCVAR
 tFID
 tGVAR
@@ -22,7 +17,6 @@ kAPP_BEGIN
 kAPP_END
 kBACKTICK / tXSTRING_BEG
 kCASE / kWHEN
-kCOLON2 (for class method calls)
 kDEF
 kDEFINED
 kDO / kLBRACE2
