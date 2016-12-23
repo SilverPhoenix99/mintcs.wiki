@@ -2,7 +2,6 @@
 
 ```
 kFOR (transform into call to #each)
-tSTRING_DVAR
 tBACK_REF
 tCVAR
 tFID
