@@ -1,3 +1,5 @@
+`kCASE / kWHEN  <- TODO: implement method "==="`
+
 # Variables / Constants (VM)
 
 ```
@@ -15,7 +17,6 @@ kALIAS
 kAPP_BEGIN
 kAPP_END
 kBACKTICK / tXSTRING_BEG
-kCASE / kWHEN
 kDEFINED
 kDO / kLBRACE2
 kDO_BLOCK / kLBRACE_ARG
